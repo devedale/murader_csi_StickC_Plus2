@@ -1,0 +1,21 @@
+.vscode/arduino.json
+.vscode/c_cpp_properties.json
+.vscode/settings.json
+esp32_marauder/.vscode/settings.json
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Build artifacts
+*.o
+*.elf
+*.map
+*.hex
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
